@@ -1,21 +1,23 @@
-# Assignment 1 - Mass Spring System
+# Assignments
+## Exercise 1 - Mass Spring System
 30.10 - 13.11.2023
 
-# Assignment 2
-13.11.2023 - 4.12.2023
+## Exercise 2
+13.11. - 4.12.2023
 
-# Assignment 3
-4.12.2023 - 18.12.2023
+## Exercise 3
+4.12. - 18.12.2023
 
 # Open Project
 18.12.2023 - 29.1.2024
+Combination of 2 of 3 exercises(?)
 
 ## Demo Day
-5.2.2024 - 9.2.2024
+5.2. - 9.2.2024
 
 ---
 
-SUBMITTING REPO LINKS IS NOT ALLOWED
+**SUBMITTING REPO LINKS IS NOT ALLOWED**
 
 ---
 1. Source Code
