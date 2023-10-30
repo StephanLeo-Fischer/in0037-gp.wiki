@@ -1,13 +1,4 @@
-# Table Of Content
-- [Ass1](assisgnment-1)
-- [Ass2](assisgnment-2)
-- [Ass3](assisgnment-3)
-- [Open Project](open-project)
-- [Tutorial for MSVS22](tutorial-for-msvs22)
-- [Recommendations](recommendations)
-
-
-# Assignment  - Mass Spring System
+# Assignment 1 - Mass Spring System
 30.10 - 13.11.2023
 
 # Assignment 2
