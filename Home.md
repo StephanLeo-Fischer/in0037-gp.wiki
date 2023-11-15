@@ -1,6 +1,16 @@
 # Assignments
 ## Exercise 1 - Mass Spring System
 30.10 - 13.11.2023
+### Meeting 15.11.2023
+Decide which branch shall be merged into master and be submitted on moodle
+#### Theo
+Ferriwheel 
+#### Sascha
+No showcase, but finished 
+#### Daniel
+random generated points
+#### Stephan
+dice-shaped spring system
 
 ## Exercise 2
 13.11. - 4.12.2023
